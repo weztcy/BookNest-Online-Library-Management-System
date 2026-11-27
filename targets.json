@@ -1,0 +1,694 @@
+{
+  "baseUrl": "http://localhost:8088",
+  "format": "1",
+  "outDir": "screenshots",
+  "targets": [
+    {
+      "module": "01-Public",
+      "name": "Halaman Landing / Katalog Buku",
+      "route": "/katalog",
+      "role": "Public",
+      "waitForSelector": ".book-card, .catalog-grid"
+    },
+    {
+      "module": "01-Public",
+      "name": "Halaman Detail Buku: Laut Bercerita",
+      "route": "/buku/1",
+      "role": "Public",
+      "waitForSelector": "h1, .detail-card, .book-detail"
+    },
+    {
+      "module": "01-Public",
+      "name": "Halaman Tentang Perpustakaan",
+      "route": "/tentang",
+      "role": "Public",
+      "waitForSelector": "h1, .about-hero, .about-card"
+    },
+    {
+      "module": "01-Public",
+      "name": "Layar Login",
+      "route": "/login",
+      "role": "Public",
+      "isOverlay": true,
+      "waitForSelector": "input[type=\"email\"], form"
+    },
+    {
+      "module": "01-Public",
+      "name": "Layar Register / Jadi Anggota",
+      "route": "/register",
+      "role": "Public",
+      "isOverlay": true,
+      "waitForSelector": "input[name=\"name\"], form"
+    },
+    {
+      "module": "01-Public",
+      "name": "Layar Lupa Password",
+      "route": "/forgot-password",
+      "role": "Public",
+      "isOverlay": true,
+      "waitForSelector": "input[type=\"email\"], form"
+    },
+    {
+      "module": "02-Member-Area",
+      "name": "Menu: Ringkasan",
+      "route": "/dashboard",
+      "role": "Member",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImtJY3VuREQybDh4UEJkMStBY3J5K3c9PSIsInZhbHVlIjoiYzFnNG1yN0FsWDZ6T0tadzlHRmNweWgyWlBieS93aVlCVHd0UG96RUxDRU50NXlZc3V3c21LTmtDNEI4QjZWT3I3b05OS0ZnRUtvdkVwbTFEMEVXSDVYZnJiR0tTWDB2UnRUVU00ZTd4alY5VnQ5eHA2QkVMbUF6Q0VwSmgzbksiLCJtYWMiOiIzN2UwNzk0ZTRlOGEzZmFjMjdhMjlmOTk0MGJiNmQ1OTQ5YWY2MzY0MzIxOGEwNjcxNjI4NjU3N2U5MTU1Yzk4IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IjRvcEFOWkFkNzdrM0R2aFQxOVBhT0E9PSIsInZhbHVlIjoicDNQblVucXhPd29hbnFBc1ZiaWUvQTV3dmZjdVlmcG5pLzNJVzA5dFVNMFFlbGc5c21Sb3J4SVJjK2lLalEvRXFNQ29VMlc5R3VVMUc5VVZjWlpFdEJmVloyYk5aT3M5SEFMZXN4cGNXQWJDa21aZDN2RHBLdXJZYW9FNHM0Q1MiLCJtYWMiOiI3MmMyMGExNmE3NjdmNDRmNjY0OGNmMThmODBkY2ExZDVmY2Y0YTZiODVlOWY3Zjc4YWUzYWY5Mzc5ZmY1YTBhIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "h1"
+    },
+    {
+      "module": "02-Member-Area",
+      "name": "Menu: Pinjaman Saya",
+      "route": "/pinjaman",
+      "role": "Member",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImtJY3VuREQybDh4UEJkMStBY3J5K3c9PSIsInZhbHVlIjoiYzFnNG1yN0FsWDZ6T0tadzlHRmNweWgyWlBieS93aVlCVHd0UG96RUxDRU50NXlZc3V3c21LTmtDNEI4QjZWT3I3b05OS0ZnRUtvdkVwbTFEMEVXSDVYZnJiR0tTWDB2UnRUVU00ZTd4alY5VnQ5eHA2QkVMbUF6Q0VwSmgzbksiLCJtYWMiOiIzN2UwNzk0ZTRlOGEzZmFjMjdhMjlmOTk0MGJiNmQ1OTQ5YWY2MzY0MzIxOGEwNjcxNjI4NjU3N2U5MTU1Yzk4IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IjRvcEFOWkFkNzdrM0R2aFQxOVBhT0E9PSIsInZhbHVlIjoicDNQblVucXhPd29hbnFBc1ZiaWUvQTV3dmZjdVlmcG5pLzNJVzA5dFVNMFFlbGc5c21Sb3J4SVJjK2lLalEvRXFNQ29VMlc5R3VVMUc5VVZjWlpFdEJmVloyYk5aT3M5SEFMZXN4cGNXQWJDa21aZDN2RHBLdXJZYW9FNHM0Q1MiLCJtYWMiOiI3MmMyMGExNmE3NjdmNDRmNjY0OGNmMThmODBkY2ExZDVmY2Y0YTZiODVlOWY3Zjc4YWUzYWY5Mzc5ZmY1YTBhIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "h1"
+    },
+    {
+      "module": "02-Member-Area",
+      "name": "Menu: Reservasi Saya",
+      "route": "/reservasi",
+      "role": "Member",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImtJY3VuREQybDh4UEJkMStBY3J5K3c9PSIsInZhbHVlIjoiYzFnNG1yN0FsWDZ6T0tadzlHRmNweWgyWlBieS93aVlCVHd0UG96RUxDRU50NXlZc3V3c21LTmtDNEI4QjZWT3I3b05OS0ZnRUtvdkVwbTFEMEVXSDVYZnJiR0tTWDB2UnRUVU00ZTd4alY5VnQ5eHA2QkVMbUF6Q0VwSmgzbksiLCJtYWMiOiIzN2UwNzk0ZTRlOGEzZmFjMjdhMjlmOTk0MGJiNmQ1OTQ5YWY2MzY0MzIxOGEwNjcxNjI4NjU3N2U5MTU1Yzk4IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IjRvcEFOWkFkNzdrM0R2aFQxOVBhT0E9PSIsInZhbHVlIjoicDNQblVucXhPd29hbnFBc1ZiaWUvQTV3dmZjdVlmcG5pLzNJVzA5dFVNMFFlbGc5c21Sb3J4SVJjK2lLalEvRXFNQ29VMlc5R3VVMUc5VVZjWlpFdEJmVloyYk5aT3M5SEFMZXN4cGNXQWJDa21aZDN2RHBLdXJZYW9FNHM0Q1MiLCJtYWMiOiI3MmMyMGExNmE3NjdmNDRmNjY0OGNmMThmODBkY2ExZDVmY2Y0YTZiODVlOWY3Zjc4YWUzYWY5Mzc5ZmY1YTBhIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "h1"
+    },
+    {
+      "module": "02-Member-Area",
+      "name": "Menu: Denda Saya",
+      "route": "/denda",
+      "role": "Member",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImtJY3VuREQybDh4UEJkMStBY3J5K3c9PSIsInZhbHVlIjoiYzFnNG1yN0FsWDZ6T0tadzlHRmNweWgyWlBieS93aVlCVHd0UG96RUxDRU50NXlZc3V3c21LTmtDNEI4QjZWT3I3b05OS0ZnRUtvdkVwbTFEMEVXSDVYZnJiR0tTWDB2UnRUVU00ZTd4alY5VnQ5eHA2QkVMbUF6Q0VwSmgzbksiLCJtYWMiOiIzN2UwNzk0ZTRlOGEzZmFjMjdhMjlmOTk0MGJiNmQ1OTQ5YWY2MzY0MzIxOGEwNjcxNjI4NjU3N2U5MTU1Yzk4IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IjRvcEFOWkFkNzdrM0R2aFQxOVBhT0E9PSIsInZhbHVlIjoicDNQblVucXhPd29hbnFBc1ZiaWUvQTV3dmZjdVlmcG5pLzNJVzA5dFVNMFFlbGc5c21Sb3J4SVJjK2lLalEvRXFNQ29VMlc5R3VVMUc5VVZjWlpFdEJmVloyYk5aT3M5SEFMZXN4cGNXQWJDa21aZDN2RHBLdXJZYW9FNHM0Q1MiLCJtYWMiOiI3MmMyMGExNmE3NjdmNDRmNjY0OGNmMThmODBkY2ExZDVmY2Y0YTZiODVlOWY3Zjc4YWUzYWY5Mzc5ZmY1YTBhIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "h1"
+    },
+    {
+      "module": "02-Member-Area",
+      "name": "Menu: Kotak Notifikasi",
+      "route": "/notifikasi",
+      "role": "Member",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImtJY3VuREQybDh4UEJkMStBY3J5K3c9PSIsInZhbHVlIjoiYzFnNG1yN0FsWDZ6T0tadzlHRmNweWgyWlBieS93aVlCVHd0UG96RUxDRU50NXlZc3V3c21LTmtDNEI4QjZWT3I3b05OS0ZnRUtvdkVwbTFEMEVXSDVYZnJiR0tTWDB2UnRUVU00ZTd4alY5VnQ5eHA2QkVMbUF6Q0VwSmgzbksiLCJtYWMiOiIzN2UwNzk0ZTRlOGEzZmFjMjdhMjlmOTk0MGJiNmQ1OTQ5YWY2MzY0MzIxOGEwNjcxNjI4NjU3N2U5MTU1Yzk4IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IjRvcEFOWkFkNzdrM0R2aFQxOVBhT0E9PSIsInZhbHVlIjoicDNQblVucXhPd29hbnFBc1ZiaWUvQTV3dmZjdVlmcG5pLzNJVzA5dFVNMFFlbGc5c21Sb3J4SVJjK2lLalEvRXFNQ29VMlc5R3VVMUc5VVZjWlpFdEJmVloyYk5aT3M5SEFMZXN4cGNXQWJDa21aZDN2RHBLdXJZYW9FNHM0Q1MiLCJtYWMiOiI3MmMyMGExNmE3NjdmNDRmNjY0OGNmMThmODBkY2ExZDVmY2Y0YTZiODVlOWY3Zjc4YWUzYWY5Mzc5ZmY1YTBhIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "h1"
+    },
+    {
+      "module": "02-Member-Area",
+      "name": "Menu: Profil Saya",
+      "route": "/profil",
+      "role": "Member",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImtJY3VuREQybDh4UEJkMStBY3J5K3c9PSIsInZhbHVlIjoiYzFnNG1yN0FsWDZ6T0tadzlHRmNweWgyWlBieS93aVlCVHd0UG96RUxDRU50NXlZc3V3c21LTmtDNEI4QjZWT3I3b05OS0ZnRUtvdkVwbTFEMEVXSDVYZnJiR0tTWDB2UnRUVU00ZTd4alY5VnQ5eHA2QkVMbUF6Q0VwSmgzbksiLCJtYWMiOiIzN2UwNzk0ZTRlOGEzZmFjMjdhMjlmOTk0MGJiNmQ1OTQ5YWY2MzY0MzIxOGEwNjcxNjI4NjU3N2U5MTU1Yzk4IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IjRvcEFOWkFkNzdrM0R2aFQxOVBhT0E9PSIsInZhbHVlIjoicDNQblVucXhPd29hbnFBc1ZiaWUvQTV3dmZjdVlmcG5pLzNJVzA5dFVNMFFlbGc5c21Sb3J4SVJjK2lLalEvRXFNQ29VMlc5R3VVMUc5VVZjWlpFdEJmVloyYk5aT3M5SEFMZXN4cGNXQWJDa21aZDN2RHBLdXJZYW9FNHM0Q1MiLCJtYWMiOiI3MmMyMGExNmE3NjdmNDRmNjY0OGNmMThmODBkY2ExZDVmY2Y0YTZiODVlOWY3Zjc4YWUzYWY5Mzc5ZmY1YTBhIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "form, h1"
+    },
+    {
+      "module": "02-Member-Area",
+      "name": "Menu Sekunder: Jelajahi Katalog",
+      "route": "/katalog",
+      "role": "Member",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImtJY3VuREQybDh4UEJkMStBY3J5K3c9PSIsInZhbHVlIjoiYzFnNG1yN0FsWDZ6T0tadzlHRmNweWgyWlBieS93aVlCVHd0UG96RUxDRU50NXlZc3V3c21LTmtDNEI4QjZWT3I3b05OS0ZnRUtvdkVwbTFEMEVXSDVYZnJiR0tTWDB2UnRUVU00ZTd4alY5VnQ5eHA2QkVMbUF6Q0VwSmgzbksiLCJtYWMiOiIzN2UwNzk0ZTRlOGEzZmFjMjdhMjlmOTk0MGJiNmQ1OTQ5YWY2MzY0MzIxOGEwNjcxNjI4NjU3N2U5MTU1Yzk4IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IjRvcEFOWkFkNzdrM0R2aFQxOVBhT0E9PSIsInZhbHVlIjoicDNQblVucXhPd29hbnFBc1ZiaWUvQTV3dmZjdVlmcG5pLzNJVzA5dFVNMFFlbGc5c21Sb3J4SVJjK2lLalEvRXFNQ29VMlc5R3VVMUc5VVZjWlpFdEJmVloyYk5aT3M5SEFMZXN4cGNXQWJDa21aZDN2RHBLdXJZYW9FNHM0Q1MiLCJtYWMiOiI3MmMyMGExNmE3NjdmNDRmNjY0OGNmMThmODBkY2ExZDVmY2Y0YTZiODVlOWY3Zjc4YWUzYWY5Mzc5ZmY1YTBhIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": ".book-card, .catalog-grid"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Ringkasan",
+      "route": "/dashboard",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Sirkulasi Buku",
+      "route": "/pinjaman",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Aksi: Modal Catat Peminjaman Baru",
+      "route": "/pinjaman",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "clickSelector": "button:has-text('Catat peminjaman'), .btn.primary",
+      "isOverlay": true,
+      "waitForSelector": "form, .modal, [role=\"dialog\"]"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Reservasi & Antrean",
+      "route": "/reservasi",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Denda & Pembayaran",
+      "route": "/denda",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Koleksi Buku",
+      "route": "/kelola/buku",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "table tbody tr, .empty-state, h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Aksi: Modal Tambah Judul Buku",
+      "route": "/kelola/buku",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "clickSelector": "button:has-text('Tambah data'), .btn.primary",
+      "isOverlay": true,
+      "waitForSelector": "form, .modal, [role=\"dialog\"]"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Eksemplar & Inventaris",
+      "route": "/kelola/inventaris",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "table tbody tr, .empty-state, h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Aksi: Modal Tambah Eksemplar",
+      "route": "/kelola/inventaris",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "clickSelector": "button:has-text('Tambah data'), .btn.primary",
+      "isOverlay": true,
+      "waitForSelector": "form, .modal, [role=\"dialog\"]"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Data Referensi",
+      "route": "/kelola/referensi",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "table tbody tr, .empty-state, h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Aksi: Modal Tambah Data Referensi",
+      "route": "/kelola/referensi",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "clickSelector": "button:has-text('Tambah data'), .btn.primary",
+      "isOverlay": true,
+      "waitForSelector": "form, .modal, [role=\"dialog\"]"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Anggota & Pengguna",
+      "route": "/kelola/anggota",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "table tbody tr, .empty-state, h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Aksi: Modal Tambah Anggota / Pengguna",
+      "route": "/kelola/anggota",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "clickSelector": "button:has-text('Tambah data'), .btn.primary",
+      "isOverlay": true,
+      "waitForSelector": "form, .modal, [role=\"dialog\"]"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Permintaan Perpanjangan",
+      "route": "/kelola/perpanjangan",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "table tbody tr, .empty-state, h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Buku Rusak & Hilang",
+      "route": "/kelola/insiden",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "table tbody tr, .empty-state, h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Aksi: Modal Tambah Kasus Buku",
+      "route": "/kelola/insiden",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "clickSelector": "button:has-text('Tambah data'), .btn.primary",
+      "isOverlay": true,
+      "waitForSelector": "form, .modal, [role=\"dialog\"]"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Laporan Perpustakaan",
+      "route": "/kelola/laporan",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": ".report-filter, form, h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Pengaturan Perpustakaan",
+      "route": "/kelola/pengaturan",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "form, .form-grid, h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Role & Hak Akses",
+      "route": "/kelola/role",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "form, table, h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Jejak Audit",
+      "route": "/kelola/audit",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "table tbody tr, .empty-state, h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Kotak Notifikasi",
+      "route": "/notifikasi",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu: Profil Saya",
+      "route": "/profil",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": "form, h1"
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Menu Sekunder: Jelajahi Katalog",
+      "route": "/katalog",
+      "role": "Admin",
+      "cookies": [
+        {
+          "name": "XSRF-TOKEN",
+          "value": "eyJpdiI6ImxXQ2QvaDNOc0hxM2E3NG9VbHpjUmc9PSIsInZhbHVlIjoiR1FRSng0eFRiN1k3UElvK2hVOGF5ZTBtRlJ0a0NQSzZCZW9Zbld5NHZ4V0FNU0lEMVE2dyttb3kwRzdGbFBMSXBocmorMWRqZk9vLy9yUUNmWlcyTG44L0NweC9TOXdXRnFTK3FyY0o0QUU4ZzFnek42U0VGWW93dUpCMjVBZDUiLCJtYWMiOiI2OTgyZmViMDE4ODU3NjFmMmVhZTkwZmQ4Y2I1ODA4ZTIxOTJmOGNjNDFhY2NkMWE1ZTRlZTM4NDFmMjc5M2Y0IiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        },
+        {
+          "name": "booknest_session",
+          "value": "eyJpdiI6IkYvRCt5RTBIbWlnV3R6am51cXU5MVE9PSIsInZhbHVlIjoianFJKzJXeXB1bUR4ZDFtc0VmYkxSM25MclFWUThoeElJamFtNDlZelRtZHNCUTMvb3B1RnNFK21DdlB3VklpMitJblN5ZkhBVTQ0Um1XN0E3K2p2STA5dmYzSDdnTmR1bVRCc3FhUWVBT0VlcndBM1NsWG5HYWZtN2xZR0hGeG0iLCJtYWMiOiJkOThhNmM3YjFjN2RmMWQzOTMwYmQ2NGEzYjI5YmQ0M2NlYWU1YTEwMTdhMDg2OWQwMzY4MWRiNWE0NTIxOTVjIiwidGFnIjoiIn0%3D",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ],
+      "waitForSelector": ".book-card, .catalog-grid"
+    }
+  ]
+}

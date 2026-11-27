@@ -1,0 +1,26 @@
+{
+    "original_rows": 450,
+    "original_changes": [],
+    "counts": {
+        "roles": 3,
+        "users": 618,
+        "authors": 136,
+        "categories": 25,
+        "publishers": 35,
+        "books": 616,
+        "book_author": 772,
+        "book_category": 822,
+        "book_copies": 3048,
+        "inventory_events": 16117,
+        "reservations": 741,
+        "loans": 3257,
+        "loan_items": 6324,
+        "renewals": 580,
+        "fines": 2950,
+        "fine_payments": 4993,
+        "book_incidents": 150,
+        "app_notifications": 20288,
+        "library_settings": 1,
+        "audit_logs": 43608
+    }
+}

@@ -1,0 +1,64 @@
+<?php
+
+use App\Http\Controllers\AdminController as M;
+use App\Http\Controllers\AuthController as A;
+use App\Http\Controllers\CatalogController as C;
+use App\Http\Controllers\CirculationController as T;
+use App\Http\Controllers\ReportController as R;
+use Illuminate\Support\Facades\Route;
+
+Route::prefix('api')->group(function () {
+    Route::get('/csrf', [A::class, 'csrf']);
+    Route::get('/me', [A::class, 'me']);
+    Route::get('/info', [C::class, 'info']);
+    Route::get('/books', [C::class, 'index']);
+    Route::get('/books/{book}', [C::class, 'show']);
+    Route::post('/login', [A::class, 'login'])->middleware('throttle:6,1');
+    Route::post('/register', [A::class, 'register'])->middleware('throttle:6,1');
+    Route::post('/forgot-password', [A::class, 'forgot'])->middleware('throttle:3,1');
+    Route::post('/reset-password', [A::class, 'reset'])->middleware('throttle:6,1');
+    Route::middleware('auth')->group(function () {
+        Route::post('/logout', [A::class, 'logout']);
+        Route::put('/profile', [A::class, 'profile']);
+        Route::get('/dashboard', [R::class, 'dashboard']);
+        Route::get('/notifications', [T::class, 'notifications']);
+        Route::patch('/notifications/{notification}', [T::class, 'read']);
+        Route::get('/reservations', [T::class, 'reservations']);
+        Route::post('/reservations', [T::class, 'reserve']);
+        Route::post('/reservations/{reservation}/action', [T::class, 'reservation']);
+        Route::get('/loans', [T::class, 'loans']);
+        Route::post('/loans', [T::class, 'createLoan']);
+        Route::get('/loans/{loan}', [T::class, 'loanDetail']);
+        Route::post('/loans/{loan}/action', [T::class, 'loanAction']);
+        Route::post('/loan-items/{item}/renew', [T::class, 'renew']);
+        Route::get('/fines', [T::class, 'fines']);
+        Route::post('/loans/{loan}/returns', [T::class, 'returns'])->middleware('permission:loans.manage');
+        Route::get('/renewals', [T::class, 'renewals'])->middleware('permission:loans.manage');
+        Route::post('/renewals/{renewal}/action', [T::class, 'decideRenewal'])->middleware('permission:loans.manage');
+        Route::post('/fines/{fine}/payments', [T::class, 'pay'])->middleware('permission:fines.manage');
+        Route::post('/fines/{fine}/waive', [M::class, 'waive'])->middleware('permission:fines.waive');
+        Route::post('/books', [C::class, 'save'])->middleware('permission:catalog.manage');
+        Route::put('/books/{book}', [C::class, 'save'])->middleware('permission:catalog.manage');
+        Route::get('/references/{type}', [C::class, 'references'])->middleware('permission:catalog.manage');
+        Route::post('/references/{type}', [C::class, 'saveReference'])->middleware('permission:catalog.manage');
+        Route::put('/references/{type}/{id}', [C::class, 'saveReference'])->middleware('permission:catalog.manage');
+        Route::get('/copies', [C::class, 'copies'])->middleware('permission:inventory.manage');
+        Route::get('/copies/{copy}', [C::class, 'copyDetail'])->middleware('permission:inventory.manage');
+        Route::post('/copies', [C::class, 'addCopies'])->middleware('permission:inventory.manage');
+        Route::put('/copies/{copy}', [C::class, 'updateCopy'])->middleware('permission:inventory.manage');
+        Route::get('/users', [M::class, 'users'])->middleware('permission:members.manage');
+        Route::get('/users/{user}', [M::class, 'userDetail'])->middleware('permission:members.manage');
+        Route::post('/users', [M::class, 'saveUser'])->middleware('permission:members.manage');
+        Route::put('/users/{user}', [M::class, 'saveUser'])->middleware('permission:members.manage');
+        Route::get('/incidents', [M::class, 'incidents'])->middleware('permission:incidents.manage');
+        Route::post('/incidents', [M::class, 'incident'])->middleware('permission:incidents.manage');
+        Route::put('/incidents/{incident}', [M::class, 'incident'])->middleware('permission:incidents.manage');
+        Route::get('/reports', [R::class, 'report'])->middleware('permission:reports.view');
+        Route::get('/settings', [M::class, 'settings'])->middleware('permission:settings.manage');
+        Route::put('/settings', [M::class, 'saveSettings'])->middleware('permission:settings.manage');
+        Route::get('/roles', [M::class, 'roles'])->middleware('permission:roles.manage');
+        Route::put('/roles/{role}', [M::class, 'saveRole'])->middleware('permission:roles.manage');
+        Route::get('/audit',[M::class, 'audit'])->middleware('permission:audit.view');
+        Route::get('/user-roles',[M::class, 'roleOptions'])->middleware('permission:users.manage');
+    });
+});

@@ -1,0 +1,74 @@
+{
+  "checked_at": "2026-11-22T08:16:02.052Z",
+  "modules": {
+    "books": 616,
+    "copies": 3048,
+    "users": 618,
+    "loans": 3257,
+    "reservations": 741,
+    "renewals": 580,
+    "fines": 2950,
+    "incidents": 150,
+    "notifications": 26,
+    "audit": 43639
+  },
+  "reports": {
+    "collection": {
+      "last_30_days": 45,
+      "csv_rows": 45,
+      "full_history": 3048
+    },
+    "loans": {
+      "last_30_days": 1034,
+      "csv_rows": 1034,
+      "full_history": 6324
+    },
+    "members": {
+      "last_30_days": 45,
+      "csv_rows": 45,
+      "full_history": 603
+    },
+    "fines": {
+      "last_30_days": 387,
+      "csv_rows": 387,
+      "full_history": 2950,
+      "outstanding_balance": 3287500
+    },
+    "payments": {
+      "last_30_days": 591,
+      "csv_rows": 591,
+      "full_history": 4993
+    }
+  },
+  "accounts": {
+    "anggota@booknest.local": {
+      "loans": 3,
+      "reservations": 2,
+      "fines": 2,
+      "notifications": 39,
+      "trend_points": 2
+    },
+    "sari@booknest.local": {
+      "loans": 2,
+      "reservations": 2,
+      "fines": 1,
+      "notifications": 32,
+      "trend_points": 1
+    },
+    "dummy.member0001@booknest.test": {
+      "loans": 15,
+      "reservations": 6,
+      "fines": 9,
+      "notifications": 81,
+      "trend_points": 1
+    },
+    "petugas@booknest.local": {
+      "loans": 3257,
+      "reservations": 741,
+      "fines": 2950,
+      "notifications": 26,
+      "trend_points": 30
+    }
+  },
+  "http_checks": 139
+}

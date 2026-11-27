@@ -1,0 +1,87 @@
+{
+    "checked_at": "2026-11-22T08:18:46+00:00",
+    "counts": {
+        "users": 618,
+        "books": 616,
+        "book_copies": 3048,
+        "authors": 136,
+        "categories": 25,
+        "publishers": 35,
+        "loans": 3257,
+        "loan_items": 6324,
+        "reservations": 741,
+        "renewals": 580,
+        "fines": 2950,
+        "fine_payments": 4993,
+        "book_incidents": 150,
+        "inventory_events": 16117,
+        "app_notifications": 20372,
+        "audit_logs": 43648
+    },
+    "statuses": {
+        "users": {
+            "Active": 535,
+            "Expired": 20,
+            "Pending": 30,
+            "Rejected": 10,
+            "Suspended": 23
+        },
+        "book_copies": {
+            "Archived": 30,
+            "Available": 2172,
+            "Borrowed": 329,
+            "Damaged": 37,
+            "Lost": 38,
+            "Maintenance": 38,
+            "Reserved": 404
+        },
+        "loans": {
+            "Active": 136,
+            "Cancelled": 109,
+            "Overdue": 47,
+            "Pending": 182,
+            "Returned": 2783
+        },
+        "reservations": {
+            "Cancelled": 103,
+            "Expired": 91,
+            "Fulfilled": 289,
+            "Pending": 12,
+            "Queued": 24,
+            "Ready": 222
+        },
+        "renewals": {
+            "Approved": 283,
+            "Pending": 27,
+            "Rejected": 270
+        },
+        "fines": {
+            "Paid": 2484,
+            "Partially Paid": 25,
+            "Unpaid": 26,
+            "Waived": 415
+        },
+        "book_incidents": {
+            "Open": 113,
+            "Resolved": 37
+        }
+    },
+    "violations": {
+        "active_copy_mismatch": 0,
+        "returned_before_borrowed": 0,
+        "borrowed_before_acquisition": 0,
+        "overlapping_copy_loans": 0,
+        "payment_total_mismatch": 0,
+        "ready_reservation_mismatch": 0,
+        "orphan_borrowed_copies": 0,
+        "orphan_reserved_copies": 0,
+        "missing_book_metadata": 0,
+        "loan_member_mismatch": 0,
+        "fine_item_member_mismatch": 0,
+        "pending_renewal_mismatch": 0,
+        "returned_loan_incomplete": 0,
+        "active_reservation_on_archived_book": 0,
+        "due_before_borrowed": 0,
+        "reservation_owner_mismatch": 0
+    }
+}
